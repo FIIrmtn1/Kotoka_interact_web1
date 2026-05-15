@@ -1,0 +1,102 @@
+{
+  "common": {
+    "skip": "Skip to journey",
+    "share": "Share your card",
+    "signup": "Start your language path",
+    "toggleAria": "Switch language to {locale}",
+    "progressLabel": "Journey progress: chapter {current} of {total}",
+    "progressKicker": "Journey"
+  },
+  "chapters": {
+    "arrival": { "name": "Arrival", "announce": "Chapter 1 of 5. Arrival." },
+    "the-gap": { "name": "The Gap", "announce": "Chapter 2 of 5. The Gap." },
+    "the-snap": { "name": "The Snap", "announce": "Chapter 3 of 5. The Snap." },
+    "the-deploy": { "name": "The Deploy", "announce": "Chapter 4 of 5. The Deploy." },
+    "transformation": { "name": "Transformation", "announce": "Chapter 5 of 5. Transformation." }
+  },
+  "arrival": {
+    "eyebrow": "Chapter 1 · Arrival",
+    "title": "The word appears before your confidence does.",
+    "narrative": "Every morning starts the same way: a phone, a chat notification, a day that moves faster than your vocabulary.",
+    "support": "Kotoka is built for the instant between seeing a word and needing to act on it.",
+    "deskTime": "09:14 Bangkok",
+    "deskLabel": "Team chat already active"
+  },
+  "gap": {
+    "eyebrow": "Chapter 2 · The Gap",
+    "title": "You know the feeling. Your thumb moves first.",
+    "narrative": "There is one word in the sentence that almost arrives, then disappears. You tap along anyway because everyone else already did.",
+    "instruction": "Tap the blurred word twice to feel the hesitation.",
+    "messagePrefix": "Can everyone please",
+    "messageSuffix": "the document before tomorrow?",
+    "blurredWord": "blurred word",
+    "wordAction": "Reveal the hidden word",
+    "commit": "You reacted before you understood."
+  },
+  "snap": {
+    "eyebrow": "Chapter 3 · The Snap",
+    "title": "Catch the word while the moment is still alive.",
+    "narrative": "Kotoka turns confusion into a memory anchor: the word, the exact chat, the time, the place, the pressure.",
+    "support": "Tap the snap button to store the moment with context.",
+    "viewfinderLabel": "Live capture",
+    "snapAction": "Capture the word consolidate",
+    "translation": "to gather and organize into one whole",
+    "location": "Office chat"
+  },
+  "deploy": {
+    "eyebrow": "Chapter 4 · The Deploy",
+    "title": "This time, you answer on purpose.",
+    "narrative": "When the word returns, it no longer feels abstract. It belongs to a real moment your brain can reach.",
+    "support": "Choose the word you would now use with confidence.",
+    "question": "Did everyone consolidate the files?",
+    "prompt": "Pick the word that matches the moment you captured.",
+    "retry": "Not quite. The right word is about bringing scattered pieces together.",
+    "success": "Exactly. This time you know what you are agreeing to.",
+    "choices": {
+      "merge": "merge",
+      "consolidate": "consolidate",
+      "submit": "submit"
+    }
+  },
+  "transformation": {
+    "eyebrow": "Chapter 5 · Transformation",
+    "title": "The city changes when the words do.",
+    "narrative": "Now the world feels less like a test and more like territory. Every sign, message, and meeting becomes usable.",
+    "support": "Your language personality is based on how you moved through the journey.",
+    "cardLabel": "Your language personality",
+    "wordGlowOne": "brief",
+    "wordGlowTwo": "reply",
+    "wordGlowThree": "belong",
+    "shareHint": "Share or download your result card.",
+    "shareDone": "Your card is ready to share.",
+    "shareError": "Sharing was interrupted. Try again to download the card.",
+    "shareNote": "Your Kotoka result"
+  },
+  "personality": {
+    "contextualExplorer": {
+      "title": "The Contextual Explorer",
+      "subtitle": "You chase meaning at the exact moment it matters.",
+      "description": "You learn fastest when language is attached to place, pressure, and purpose."
+    },
+    "quietDeployer": {
+      "title": "The Quiet Deployer",
+      "subtitle": "You absorb the room before you make your move.",
+      "description": "You prefer confidence built through reflection, then deploy words carefully."
+    },
+    "confidentConnector": {
+      "title": "The Confident Connector",
+      "subtitle": "You turn recognition into action quickly.",
+      "description": "Once a word lands, you use it decisively and keep the conversation moving."
+    },
+    "curiousLinguist": {
+      "title": "The Curious Linguist",
+      "subtitle": "You inspect every option before you commit.",
+      "description": "Your strength is comparison. You build nuanced understanding before responding."
+    },
+    "intuitiveLearner": {
+      "title": "The Intuitive Learner",
+      "subtitle": "You grow by staying in motion.",
+      "description": "You do not wait for perfect certainty. You learn through repeated real-world contact."
+    }
+  }
+}
