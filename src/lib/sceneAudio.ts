@@ -92,6 +92,7 @@ export class SceneAudioController {
   private master: GainNode | null = null;
   private bundle: AudioBundle | null = null;
   private activeScene: JourneySceneId | null = null;
+  private volume = 0.72;
   private enabled = false;
 
   async enable(scene: JourneySceneId) {
@@ -107,7 +108,7 @@ export class SceneAudioController {
     }
 
     this.enabled = true;
-    rampTo(this.master!.gain, 0.82, this.context, 0.5);
+    rampTo(this.master!.gain, this.volume, this.context, 0.5);
     this.setScene(scene);
   }
 
@@ -116,6 +117,13 @@ export class SceneAudioController {
 
     this.enabled = false;
     rampTo(this.master.gain, 0, this.context, 0.3);
+  }
+
+  setVolume(volume: number) {
+    this.volume = Math.min(1, Math.max(0, volume));
+    if (!this.context || !this.master || !this.enabled) return;
+
+    rampTo(this.master.gain, this.volume, this.context, 0.18);
   }
 
   setScene(scene: JourneySceneId) {

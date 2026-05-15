@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import { PointerEvent, useEffect, useRef, useState } from "react";
 import { JourneySceneId, SceneAudioController } from "@/lib/sceneAudio";
 
@@ -105,6 +106,7 @@ export default function JourneyExperience() {
   const audioRef = useRef<SceneAudioController | null>(null);
   const [activeScene, setActiveScene] = useState<SceneId>("freeze");
   const [soundOn, setSoundOn] = useState(false);
+  const [soundVolume, setSoundVolume] = useState(72);
   const [timeLeft, setTimeLeft] = useState(8);
   const [typed, setTyped] = useState("");
   const [keyboard, setKeyboard] = useState(() => keyboardSeed.toUpperCase().split("").slice(0, 10));
@@ -149,6 +151,10 @@ export default function JourneyExperience() {
   }, [activeScene]);
 
   useEffect(() => {
+    audioRef.current?.setVolume(soundVolume / 100);
+  }, [soundVolume]);
+
+  useEffect(() => {
     if (activeScene !== "freeze" || freezeDone) return;
 
     const timer = window.setInterval(() => {
@@ -178,6 +184,7 @@ export default function JourneyExperience() {
     setSoundOn(nextSoundOn);
 
     if (nextSoundOn) {
+      audioRef.current?.setVolume(soundVolume / 100);
       await audioRef.current?.enable(activeScene);
       audioRef.current?.playAccent("success");
       return;
@@ -292,6 +299,18 @@ export default function JourneyExperience() {
           >
             <Icon name={soundOn ? "volume_up" : "volume_off"} />
           </button>
+          <label className="volume-control" aria-label="Scene volume">
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value={soundVolume}
+              onChange={(event) => setSoundVolume(Number(event.target.value))}
+              aria-label="Scene volume"
+              style={{ "--volume": `${soundVolume}%` } as CSSProperties}
+            />
+            <span>{soundVolume}%</span>
+          </label>
           <button type="button" aria-label="Notifications">
             <Icon name="notifications" />
           </button>
